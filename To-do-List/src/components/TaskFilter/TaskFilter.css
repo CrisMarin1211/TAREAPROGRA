@@ -1,0 +1,15 @@
+.task-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.task-filter-select {
+  padding: 8px 12px;
+  color: #3f0020;
+  border: 1px solid #3f0020;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #f8f8ea;
+}

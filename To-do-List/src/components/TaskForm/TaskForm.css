@@ -1,0 +1,48 @@
+form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #3f0020;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+form select {
+  padding: 8px 12px;
+  border: 1px solid #3f0020;
+  border-radius: 8px;
+  color: #3f0020;
+  background: #f8f8ea;
+  font-size: 14px;
+}
+
+.btn-form {
+  background: #3f0020;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+
+}
+
+.btn-form:hover {
+  background: #7e0240;
+  color: white;
+}
+
+.task-input{
+  background-color: #f8f8ea;
+  color: #3f0020;
+
+}
+
